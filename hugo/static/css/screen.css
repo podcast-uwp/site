@@ -692,25 +692,24 @@ li {
 
 /* OVERRIDE REMARK42 STYLES */
 
-.remark42__last-comments .comment_view_preview.comment_theme_light .comment__info {
+.remark42__last-comments .remark42__last-comments-item .remark42__last-comments-info {
 	color: #526f9a;
 }
 
-.remark42__last-comments .comment {
+.remark42__last-comments .remark42__last-comments-item {
 	margin-bottom: 1px;
 	padding-bottom: 1px;
 	line-height: 1.1em;
 	margin-top: 0.5em;
 }
 
-.remark42__last-comments .comment_view_preview .comment__username,
-.remark42__last-comments .comment_view_preview .comment__title-link {
+.remark42__last-comments .remark42__last-comments-item .remark42__last-comments-username,
+.remark42__last-comments .remark42__last-comments-item .remark42__last-comments-title-link {
 	color: #526f9a;
 	text-decoration: none;
 }
 
-.remark42__last-comments .comment_view_preview .comment__title,
-.remark42__last-comments .comment_view_preview.comment_theme_dark .comment__title,
-.remark42__last-comments .comment_view_preview.comment_theme_light .comment__title {
+.remark42__last-comments .remark42__last-comments-item .remark42__last-comments-title {
 	padding-bottom: 3px;
+	color: #526f9a;
 }
