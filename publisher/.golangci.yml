@@ -40,6 +40,9 @@ linters:
       line-length: 140
     misspell:
       locale: US
+    staticcheck:
+      checks:
+        - all
   exclusions:
     generated: lax
     rules:
