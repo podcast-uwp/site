@@ -18,7 +18,7 @@ func TestCreateEpisodeCmd(t *testing.T) {
 	require.NoError(t, err)
 	defer os.RemoveAll(tempDir)
 
-	mockEpNumFn := func(url, reEpisodeNumber string) (int, error) {
+	mockEpNumFn := func(_, _ string) (int, error) {
 		return 5, nil
 	}
 	nowFn = func() time.Time {
@@ -80,7 +80,7 @@ func TestGetNextEpisodeNum(t *testing.T) {
 </body>
 </html>
 `
-	ts := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+	ts := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) {
 		fmt.Fprintln(w, samplePodcastPage)
 	}))
 	defer ts.Close()

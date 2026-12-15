@@ -88,7 +88,7 @@ func main() {
 	setupLog(opts.Dbg)
 	st := time.Now()
 
-	if p.Active != nil && p.Command.Find("prep") == p.Active {
+	if p.Active != nil && p.Find("prep") == p.Active {
 		if err := createEpisodeCmd(opts.PrepEpisode, getEpisodeNumber); err != nil {
 			log.Fatalf("[PANIC] %v", err)
 		}
@@ -96,7 +96,7 @@ func main() {
 		return
 	}
 
-	if p.Active != nil && p.Command.Find("mp3") == p.Active {
+	if p.Active != nil && p.Find("mp3") == p.Active {
 		if err := setMp3TagsCmd(opts.Mp3Tags); err != nil {
 			log.Fatalf("[PANIC] %v", err)
 		}
@@ -104,7 +104,7 @@ func main() {
 		return
 	}
 
-	if p.Active != nil && p.Command.Find("deploy") == p.Active {
+	if p.Active != nil && p.Find("deploy") == p.Active {
 		if err := deployCmd(opts.Deploy); err != nil {
 			log.Fatalf("[PANIC] %v", err)
 		}
@@ -112,7 +112,7 @@ func main() {
 		return
 	}
 
-	if p.Active != nil && p.Command.Find("git") == p.Active {
+	if p.Active != nil && p.Find("git") == p.Active {
 		if err := gitCmd(opts.Git); err != nil {
 			log.Fatalf("[PANIC] %v", err)
 		}
