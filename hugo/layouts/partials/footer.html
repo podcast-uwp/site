@@ -24,6 +24,7 @@
     components: ['counter', 'last-comments'],
     {{ else if eq (substr .URL 0 3) "/p/" }}
     components: ['embed', 'last-comments'],
+    custom_properties: { '--font-family': '"PT Sans Caption", "Istok Web", Arial, Verdana, Helvetica, sans-serif' },
     {{ end }}
   };
 </script>
