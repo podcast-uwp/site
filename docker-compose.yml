@@ -88,6 +88,7 @@ services:
       # - AUTH_FACEBOOK_CSEC
       - AUTH_EMAIL_FROM=confirmation@umputun.com
       - POSITIVE_SCORE=true
+      - PREMODERATION=none
 
     volumes:
       - ./var/remark42:/srv/var
